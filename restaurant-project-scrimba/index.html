@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <!-- Google fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Smythe&display=swap" rel="stylesheet">
+        <script src="index.js" type="module" defer></script>
+    </head>
+    <body>
+        <header>
+            <img class="banner-img" src="images/background-image.png" alt="A high quality image of a cheeseburger">
+            <div class="header-text">
+                <h1>Jimmy's Diner</h1>
+                <h2>The best burgers and pizzas in town</h2>
+            </div>
+        </header>
+        <main>
+            <div class="container">
+                <section class="menu-items" id="menu-items">
+                     <!-- Menu Items inserted via JavaScript -->
+                </section>
+                
+                <section class="order-details hidden" id="order-details">
+                    <h2>Your Order</h2>
+                    <div class="order-items" id="order-items">
+                        <!-- Ordered items inserted via JavaScript -->
+                    </div>
+                    <div class="order-total flex">
+                        <h3>Total Price:</h3>
+                        <p class="order-item-price" id="order-total">$14</p>
+                    </div>
+                    <button class="complete-order-btn" id="complete-order-btn">Complete order</button>
+                </section>
+                <section class="order-confirmation hidden" id="order-confirmation">
+                    <h2>Thanks, James! Your order is on the way</h2>
+                </section>
+            </div>
+            <div class="modal hidden" id="modal">
+                <form class="order-form" id="order-form">
+                    <h2>Enter card details</h2>
+                    <div class="form-inputs">
+                        <input type="text" placeholder="Enter your name" name="name" required>
+                        <input type="text" placeholder="Enter card number" name="card-number" required>
+                        <input type="text" placeholder="Enter CVV" name="cvv" required> 
+                    </div>
+                    <button type="submit" class="complete-order-btn">Pay</button>
+                </form>
+            </div>
+        </main>
+    </body>
+</html>
+
